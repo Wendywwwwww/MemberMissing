@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小组成员失踪案 1 - Lime</title>
+    <!-- 引入样式表 -->
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入 Lucide 图标库脚本 -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="window">
+            <!-- 标题栏 -->
+            <div class="title-bar">
+                <div class="lime-logo-mini-container">
+                    <div class="lime-logo-mini">
+                        <div class="logo-inner">
+                            <div class="line l1"></div><div class="line l2"></div>
+                            <div class="line l3"></div><div class="line l4"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </div>
+                    <span class="lime-text">LIME</span>
+                </div>
+            </div>
+
+            <!-- 主体内容 -->
+            <div class="main-content">
+                <!-- 顶部 Logo 和标题 -->
+                <div class="brand-section">
+                    <div class="logo-large">
+                        <div class="logo-inner-large">
+                            <div class="line-lg l1"></div><div class="line-lg l2"></div>
+                            <div class="line-lg l3"></div><div class="line-lg l4"></div>
+                            <div class="dot-lg"></div>
+                        </div>
+                        <div class="notification-dot"></div>
+                    </div>
+                    <h1 class="main-title">完成你的 <span class="highlight">小组作业吧！</span></h1>
+                </div>
+
+                <!-- 左右分栏 -->
+                <div class="grid-columns">
+                    <!-- 左侧 -->
+                    <div class="col-left">
+                        <section class="info-block">
+                            <div class="block-header">
+                                <i data-lucide="terminal" class="icon-green"></i>
+                                <h3>背景</h3>
+                            </div>
+                            <div class="block-content">
+                                <p>你是<b>小李</b>，是<b>霓虹大学</b>的一名留学生。前阵子因为个人紧急事务回国了一周，虽然暂时离开了校园，但你依然担任着<b>小组组长</b>的职责。</p>
+                                <p>今天是回到霓虹的第一天，你需要尽快与<b>组员</b>取得联系，共同推进并完成本次的小组作业。</p>
+                                <p class="id-hint">你的 Lime 账号 ID 是：lsw_200555</p>
+                            </div>
+                        </section>
+
+                        <section class="info-block">
+                            <div class="block-header">
+                                <i data-lucide="info" class="icon-green"></i>
+                                <h3>小引导</h3>
+                            </div>
+                            <ul class="guide-list">
+                                <li>网页注脚的数字越大，意味着你离真相越近。</li>
+                                <li>任何具备搜索功能的页面都可能隐藏着关键线索。</li>
+                            </ul>
+                        </section>
+                    </div>
+
+                    <!-- 右侧 -->
+                    <div class="col-right">
+                        <div class="disclaimer">
+                            <i data-lucide="shield-alert" class="icon-amber"></i>
+                            <div>
+                                <p class="desc-tag">重要声明</p>
+                                <p class="desc-text">本游戏纯属虚构。所有提及的人物、事件及地点均由创作团队虚设。如有雷同，纯属巧合。请勿代入现实，亦勿在此输入任何真实的个人隐私信息。</p>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="login-area">
+                            <div class="input-wrapper">
+                                <i data-lucide="user-circle" class="input-icon"></i>
+                                <input type="text" id="account-input" placeholder="输入你的 Lime 账号 ID">
+                            </div>
+                            <button id="start-button" disabled>
+                                <span>开始游戏</span>
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 页脚 -->
+                <div class="footer">
+                    <p class="page-num">1 / 50</p>
+                    <p class="copyright">© 2026 一坨和另一坨</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- 引入功能脚本 -->
+    <script src="script.js"></script>
+</body>
+</html>
